@@ -1,0 +1,66 @@
+\chapter{本论文用到的匝道控制对比方法计算}\label{cha:appendix1}
+
+
+\section{LRM策略：ALINEA算法}\label{sec:A.1}
+
+ALINEA是一种经典的LRM算法，也是一种闭环反馈控制算法，其参数可以选择或者标定，思想来源于自动控制理论的PID算法，通过调节匝道汇入量以保证下游主线的道路占有率尽可能的处于理想状态。其基本模型如下\cite{papageorgiou1991alinea}：
+
+\begin{equation}
+\begin{aligned}
+r_{i}\left ( k \right )= r_{i}\left ( k-1 \right )+K_{r}\left [ O_{c}-O_{out}\left ( k-1 \right ) \right ]
+\end{aligned}
+\end{equation}
+
+式中， $r_{i}\left ( k \right )$ 指第 $k$ 个控制步的入口匝道 $i$ 的调节率（veh/h）；
+$K_{r}$ 指固定的调整参数（veh/h/\%），用于调整回馈控制中固定的外部扰动，一般取[70, 200]；
+$O_{c}$ 指理想状态下的主线道路占有率（\%），一般取值[18, 31]；
+$O_{out}\left ( k-1 \right )$ 指第 $k-1$ 个控制步主线下游的占有率（\%）。
+
+在实际应用中，需要将入口匝道调节率转换为一个控制周期内的绿灯时长。本论文采用的是车队调节放行方式中的等周期策略，车队调节方式是指每个绿灯时段允许两辆及以上（车群）的车进入快速路，而等周期放行策略就是在固定信号控制周期的基础上，通过匝道调节率来计算绿灯时间，其中，红绿灯时长会随匝道调节率的不同而改变，因此能够很好的适应交通需求的变化。如下式所示：
+
+\begin{equation}
+\begin{aligned}
+	\label{equ:duration}
+	G_{i,k}=\frac{r_{i}\left (k \right )}{r_i^{sat}}\cdot C_{i}
+\end{aligned}
+\end{equation}
+
+式中，$G_{i,k}$ 指第 $k$ 个控制步入口匝道 $i$ 的绿灯持续时间；
+$r_i^{sat}$ 指的是入口匝道 $i$ 的饱和流率（veh/h），一般取1800pcu/h/lane；
+$C_{i}$ 指入口匝道 $i$ 的信号周期时长。
+
+\section{CRM策略：BOTTLENECK算法}\label{sec:A.2}
+
+BOTTLENECK算法是一种经典的竞争型CRM算法，计算确定每个上游入口匝道的调节率，再通过各个层面的调节率计算，选择最为严格的作为最终系统调节率，本论文所采用的BOTTLENECK算法结合了文献\cite{zhang2019extracting}，其基本计算与步骤如下：
+
+步骤1：检测第 $k-1$ 个控制步瓶颈路段 $b$ 的速度 $v_{b,k-1}$ 有无超过阈值 $v_b^{thr}$。
+
+步骤2：检测第 $k-1$ 个控制步瓶颈路段 $b$ 的总流入 $(q_{b,k-1}^{um}+q_{i,b,k-1})$ 是否大于总流出 $(q_{b,k-1}^{dm}+q_{j,b,k-1})$， 其中，$q_{b,k-1}^{um}$、$q_{i,b,k-1}$、$q_{b,k-1}^{dm}$、$q_{j,b,k-1}$ 分别代表主线上游流入量、上游入口匝道 $i$ 流入量、主线下游流出量、下游出口 $j$ （出口匝道或主线下游）流出量。
+
+步骤3：如果前两个步骤确认，即速度未超过阈值速度，且总流入大于总流出，则计算下一控制步 $k$ 的瓶颈路段流入减少量，即总流入-总流出，有下式。
+
+\begin{equation}
+\begin{aligned}
+	{\Delta q}_{b,k}=\left(q_{b,k-1}^{um}+q_{i,b,k-1}\right)-\left(q_{b,k-1}^{dm}+q_{j,b,k-1}\right)
+\end{aligned}
+\end{equation}
+
+步骤4：计算入口匝道 $i$ 的流入减少量 ${\Delta q}_{i,b,k}={\Delta q}_{b,k}\cdot W_{i,b,k}$，其中 $W_{i,b,k}=\frac{d_{i,b,k}}{\sum_{i} d_{i,b,k}}$ 是入口匝道 $i$ 相对于瓶颈路段 $b$ 的权重，而 $d_{i,b,k}=\sum_{j\in D_b} d_{i,j,k}$ 指的从入口匝道 $i$ 发出过瓶颈路段 $b$ 的需求量，其中 $D_b$ 表示的是位于瓶颈路段 $b$ 下游的目的地集合，而 $d_{i,j,k}$ 则表示匝道 $i$ 到出口 $j$ 的需求。
+
+步骤5：计算入口匝道 $i$ 的瓶颈调节率，有$r_{i,k}^B=r_{i,k-1}-\displaystyle \max_{b}{\Delta q}_{i,b,k}$。
+
+步骤6：计算入口匝道 $i$ 的单点调节率，有$r_{i,k}^L=
+\begin{cases} 
+	q_{i,k-1}^{cap}-q_{i,k-1}^{UP},  & v_{b,k-1}\geq v_b^{thr} \\
+	r_i^{min}, & v_{b,k-1}< v_b^{thr}
+\end{cases}$，其中，$r_i^{min}$ 为最小调节率，本论文取 $200pcu/5min$。
+
+步骤7：计算初始系统调节率，将瓶颈调节率与单点调节率取最小，即$r_{i,k}=min\left(r_{i,k}^L,r_{i,k}^B\right)$。
+
+步骤8：计算避免排队溢出的最小调节率，有 $r_{i,k}^{queue}=d_{i,k}-\dfrac{\left(S_i^{ON}-N_{i,k-1}^{ON}\right)}{\mathfrak{L}}$，其中，$N_{i,k-1}^{ON}$ 是入口匝道 $i$ 当前控制步 $k-1$ 的排队车辆数，$d_{i,k}$ 是下一控制步 $k-1$ 的流入需求，$S_i^{ON}$ 是入口匝道 $i$ 的存储容量，$\mathfrak{L}$ 是一个控制步的时长。
+
+步骤9：为避免某些入口匝道一直关闭，系统调节率不应小于最小调节率，因此调整最终系统调节率为：$r_{i,k}=max\left(r_{i,k},r_{i,k}^{queue},r_i^{min}\right)$。
+
+步骤10：将最终系统调节率转化为入口匝道的绿灯时间，参考式 （\ref{equ:duration}）。
+
+\endinput

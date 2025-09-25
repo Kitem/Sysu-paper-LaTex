@@ -1,0 +1,35 @@
+\begin{thebibliography}{1}
+\providecommand{\bibauthor}[1]{#1}
+\providecommand{\bibeditor}[1]{#1}
+\providecommand{\bibtranslator}[1]{#1}
+\providecommand{\bibtitle}[1]{#1}
+\providecommand{\bibbooktitle}[1]{#1}
+\providecommand{\bibjournal}[1]{#1}
+\providecommand{\bibmark}[1]{#1}
+\providecommand{\bibcountry}[1]{#1}
+\providecommand{\bibpatentid}[1]{#1}
+\providecommand{\bibedition}[1]{#1}
+\providecommand{\biborganization}[1]{#1}
+\providecommand{\bibaddress}[1]{#1}
+\providecommand{\bibpublisher}[1]{#1}
+\providecommand{\bibinstitution}[1]{#1}
+\providecommand{\bibschool}[1]{#1}
+\providecommand{\bibvolume}[1]{#1}
+\providecommand{\bibnumber}[1]{#1}
+\providecommand{\bibversion}[1]{#1}
+\providecommand{\bibpages}[1]{#1}
+\providecommand{\bibmodifydate}[1]{#1}
+\providecommand{\bibcitedate}[1]{#1}
+\providecommand{\bibyear}[1]{#1}
+\providecommand{\bibdate}[1]{#1}
+\providecommand{\biburl}[1]{{#1}}
+
+\bibitem{YZCL202509015}
+\bibauthor{李艳芝}\@.
+  \bibtitle{围产期母猪气血两虚证候及防治措施}\bibmark{[J/OL]}\@.
+  \bibjournal{养殖与饲料}\@, \bibyear{2025}\@,
+  \bibvolume{24}\bibnumber{(09)}\thinspace{}\textnormal{:
+  }\bibpages{75\thinspace{}\textnormal{--}\thinspace{}77}\@.
+  \biburl{http://dx.doi.org/10.13300/j.cnki.cn42-1648/s.2025.09.015}\@.
+
+\end{thebibliography}

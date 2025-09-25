@@ -1,0 +1,1699 @@
+%%
+% 参考文献
+% 本模板文后参考文献格式采用国家标准《文后参考文献著录规则》中的标准形式
+%参考文献是毕业设计(论文)不可缺少的组成部分，它反映毕业设计(论文)的取材来源、材料的广博程度和材料的可靠程度，也是作者对他人知识成果的承认和尊重。一份完整的参考文献可向读者提供一份有价值的信息资料。
+%“参考文献”为论文中所有引文、引用观点以及对论文有重要影响和启发的文献
+%参考文献出处最好为高档次杂志期刊及会议论文：
+%毕业论文中，参考所涉及到的网络文章、政府文件等非标准文献，在文中以脚注形式出现。
+%不要大量引用博士硕士论文
+%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%！！根据学院老师要求，英文作者名字只需首字母大写，所以请大家如示例所示只将英文作者姓氏首字母大写，并加一个大括号！！
+%%！！！如果需要加入网址（url)且网址中出现%等特殊符号，需要与正文一样在其前面添加“\”，否则会出错！！！
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+@book{李健2013匝道交通控制理论与方法,
+	title={匝道交通控制理论与方法},
+	author={李健},
+	address={北京},
+	publisher={北京交通大学出版社},
+	year={2013},
+}
+
+@masterthesis{leng2022,
+	author={冷宁},
+	title={恶劣天气下高速公路收费站调流控制方法},
+	address={长春},
+	school={吉林大学},
+	year={2022年}
+}
+
+@inproceedings{章程2018基于数据的城市快速路主动交通管理与控制,
+	author={章程 and 杨晓光}, 
+	title={基于数据的城市快速路主动交通管理与控制},
+	booktitle={第十三届中国智能交通年会论文集},
+	year={2018},
+	pages={402-409},
+	address={天津},
+	month={},
+	organization={同济大学},
+}
+
+@article{zhu2023optimal,
+	title={Optimal number and locations of automatic vehicle identification sensors considering link travel time estimation},
+	author={Zhu, Yiting and He, Zhaocheng and Zhang, Xinshao},
+	journal={IET Intelligent Transport Systems},
+	year={2023},
+	publisher={Wiley Online Library}
+}
+
+@article{Xu2022application,
+	author = {Xu, Wenjin and Dong, Shaokang},
+	year = {2022},
+	month = {01},
+	pages = {1-11},
+	title = {Application of Artificial Intelligence in an Unsupervised Algorithm for Trajectory Segmentation Based on Multiple Motion Features},
+	volume = {2022},
+	journal = {Wireless Communications and Mobile Computing}
+}
+
+@article{Meseck2016IsMG,
+	title={Is missing geographic positioning system data in accelerometry studies a problem, and is imputation the solution?},
+	author={Kristin Meseck and Marta M. Jankowska and Jasper Schipperijn and Loki Natarajan and Suneeta Godbole and Jordan A. Carlson and Michelle Takemoto and Katie Crist and Jacqueline Kerr},
+	journal={Geospatial health},
+	year={2016},
+	volume={11 2},
+	pages={
+	403
+	}
+}
+
+@article{Soares2015GRASP,
+	author = {Soares, Amilcar and Moreno, Bruno and Times, Valéria and Matwin, Stan and Cabral, Lucidio},
+	year = {2015},
+	month = {01},
+	pages = {},
+	title = {GRASP-UTS: an algorithm for unsupervised trajectory segmentation},
+	volume = {29},
+	journal = {International Journal of Geographical Information Science}
+
+}
+
+@article{Damiani2018ClusterbasedTS,
+	title={Cluster-based trajectory segmentation with local noise},
+	author={Maria Luisa Damiani and Fatima Hachem and Hamza Issa and Nathan Ranc and Paul R. Moorcroft and Francesca Cagnacci},
+	journal={Data Mining and Knowledge Discovery},
+	year={2018},
+	volume={32},
+	pages={1017 - 1055}
+
+}
+
+
+@inproceedings{Etemad2019Segmentation,
+	title={A Trajectory Segmentation Algorithm Based on Interpolation-based Change Detection Strategies.},
+	author={Etemad, Mohammad and J{\'u}nior, Am{\'\i}lcar Soares and Hoseyni, Arazoo and Rose, Jordan and Matwin, Stan},
+	booktitle={EDBT/ICDT Workshops},
+	volume={31},
+	pages={6--6},
+	year={2019}
+}
+
+
+@article{Etemad2021sws,
+	author = {Etemad, Mohammad and Soares, Amilcar and Etemad, Elham and Rose, Jordan and Torgo, Luís},
+	year = {2021},
+	month = {04},
+	pages = {},
+	title = {SWS: an unsupervised trajectory segmentation algorithm based on change detection with interpolation kernels},
+	volume = {25},
+	journal = {GeoInformatica}
+
+}
+
+@article{Savitzky1964,
+	author = {Savitzky, Abraham and Golay, Marcel J. E.},
+	title = {Smoothing and Differentiation of Data by Simplified Least Squares Procedures},
+	journal = {Analytical Chemistry},
+	volume = {36},
+	number = {8},
+	pages = {1627-1639},
+	year = {1964}
+
+}
+
+@INPROCEEDINGS{Christos9294673,
+	author={Markos, Christos and Yu, James J.Q.},
+	booktitle={2020 IEEE 23rd International Conference on Intelligent Transportation Systems (ITSC)}, 
+	title={Unsupervised Deep Learning for GPS-Based Transportation Mode Identification}, 
+	year={2020},
+	volume={},
+	number={},
+	pages={1-6}
+	}
+
+@inproceedings{XieGirshick-773,
+	title={Unsupervised deep embedding for clustering analysis},
+	author={Xie, Junyuan and Girshick, Ross and Farhadi, Ali},
+	booktitle={International conference on machine learning},
+	pages={478--487},
+	year={2016},
+	organization={PMLR}
+}
+
+@inproceedings{MullickAppert-Rolland-771,
+	title={Methods of density estimation for pedestrians moving in small groups without a spatial boundary},
+	author={Mullick, Pratik and Appert-Rolland, C{\'e}cile and Warren, William H and Pettr{\'e}, Julien},
+	booktitle={International Conference on Traffic and Granular Flow},
+	pages={43--50},
+	year={2022},
+	organization={Springer}
+}
+
+@article{Simonyan-822,
+	title={Very deep convolutional networks for large-scale image recognition},
+	author={Simonyan, Karen and Zisserman, Andrew},
+	journal={arXiv preprint arXiv:1409.1556},
+	year={2014}
+}
+
+@article{
+	DabiriHeaslip-776,
+	Author = {Dabiri, Sina and Heaslip, Kevin},
+	Title = {Inferring transportation modes from GPS trajectories using a convolutional neural network},
+	Journal = {Transportation Research Part C: Emerging Technologies},
+	Volume = {86},
+	Pages = {360-371},
+	Year = {2018} }
+	
+
+@InProceedings{pmlr-v5-maaten09a,
+	title = 	 {Learning a Parametric Embedding by Preserving Local Structure},
+	author = 	 {van der Maaten, Laurens},
+	booktitle = 	 {Proceedings of the Twelfth International Conference on Artificial Intelligence and Statistics},
+	pages = 	 {384--391},
+	year = 	 {2009},
+	editor = 	 {van Dyk, David and Welling, Max},
+	volume = 	 {5},
+	series = 	 {Proceedings of Machine Learning Research},
+	address = 	 {Hilton Clearwater Beach Resort, Clearwater Beach, Florida USA},
+	month = 	 {16--18 Apr},
+	publisher =    {PMLR},
+	pdf = 	 {http://proceedings.mlr.press/v5/maaten09a/maaten09a.pdf}
+
+}
+
+
+@inproceedings{Glorot2011DeepSR,
+	title={Deep sparse rectifier neural networks},
+	author={Glorot, Xavier and Bordes, Antoine and Bengio, Yoshua},
+	booktitle={Proceedings of the fourteenth international conference on artificial intelligence and statistics},
+	pages={315--323},
+	year={2011},
+	organization={JMLR Workshop and Conference Proceedings}
+}
+
+@article{WU2024108612,
+	title={Transformer Autoencoder for K-means Efficient clustering},
+	author={Wu, Wenhao and Wang, Weiwei and Jia, Xixi and Feng, Xiangchu},
+	journal={Engineering Applications of Artificial Intelligence},
+	volume={133},
+	pages={108612},
+	year={2024},
+	publisher={Elsevier}
+}
+
+
+@inproceedings{GuoXifeng,
+	title={Improved deep embedded clustering with local structure preservation.},
+	author={Guo, Xifeng and Gao, Long and Liu, Xinwang and Yin, Jianping},
+	booktitle={Ijcai},
+	volume={17},
+	pages={1753--1759},
+	year={2017}
+}
+
+@inproceedings{XieGirshick,
+	title={Unsupervised deep embedding for clustering analysis},
+	author={Xie, Junyuan and Girshick, Ross and Farhadi, Ali},
+	booktitle={International conference on machine learning},
+	pages={478--487},
+	year={2016},
+	organization={PMLR}
+}
+
+
+@article{saeipour2023,
+	title={A fuzzy clustering approach to identify pedestrians’ traffic behavior patterns},
+	author={Saeipour, Parisa and Sarbakhsh, Parvin and Salemi, Saman and Aghdam, Fatemeh Bakhtari},
+	journal={Journal of Research in Health Sciences},
+	volume={23},
+	number={3},
+	pages={e00592},
+	year={2023}
+}
+
+@article{jiang2024x,
+	title={X-light: Cross-city traffic signal control using transformer on transformer as meta multi-agent reinforcement learner},
+	author={Jiang, Haoyuan and Li, Ziyue and Wei, Hua and Xiong, Xuantang and Ruan, Jingqing and Lu, Jiaming and Mao, Hangyu and Zhao, Rui},
+	journal={arXiv preprint arXiv:2404.12090},
+	year={2024}
+}
+
+
+@article{schwirten2024,
+	title={Ambiguous Annotations: When is a pedestrian not a pedestrian?},
+	author={Schwirten, Luisa and Scholz, Jannes and Kondermann, Daniel and Keuper, Janis},
+	journal={arXiv preprint arXiv:2405.08794},
+	year={2024}
+}
+
+@article{sadeghi2024,
+	title={Deep clustering with self-supervision using pairwise similarities},
+	author={Sadeghi, Mohammadreza and Armanfard, Narges},
+	journal={arXiv preprint arXiv:2405.03590},
+	year={2024}
+}
+
+@article{t-SNE2008,
+	title = "Visualizing High-Dimensional Data Using t-SNE",
+	author = "{van der Maaten}, L.J.P. and G.E. Hinton",
+	note = "Pagination: 27",
+	year = "2008",
+	language = "English",
+	volume = "9",
+	pages = "2579--2605",
+	journal = "Journal of Machine Learning Research",
+	issn = "1532-4435",
+	publisher = "Microtome Publishing",
+	number = "nov",
+}
+
+
+@inproceedings{PalmaBogorny-750,
+	title={A clustering-based approach for discovering interesting places in trajectories},
+	author={Palma, Andrey Tietbohl and Bogorny, Vania and Kuijpers, Bart and Alvares, Luis Otavio},
+	booktitle={Proceedings of the 2008 ACM symposium on Applied computing},
+	pages={863--868},
+	year={2008}
+}
+
+
+@article{
+	Hwang-752,
+	Author = {Sungsoon Hwang, Cynthia VanDeMark Navdeep Dhatt and Crews, Ryan T.},
+	Title = {Segmenting human trajectory data by movement states while addressing signal loss and signal noise},
+	Journal = {International Journal of Geographical Information Science},
+	Volume = {32},
+	Number = {7},
+	Pages = {1391--1412},
+	Year = {2018} }
+	
+@article{
+	ZhouChen-751,
+	Author = {Zhou, Yang and Chen, Yi and Pi, Dechang},
+	Title = {Discovery of stay area in indoor trajectories of moving objects},
+	Journal = {Expert Systems with Applications},
+	Volume = {170},
+	Pages = {114501},
+	Year = {2021} }
+	
+@article{bron1973algorithm,
+	title={Algorithm 457: finding all cliques of an undirected graph},
+	author={Bron, Coen and Kerbosch, Joep},
+	journal={Communications of the ACM},
+	volume={16},
+	number={9},
+	pages={575--577},
+	year={1973},
+	publisher={ACM New York, NY, USA}
+}
+
+
+@inproceedings{woo2018,
+	title={Cbam: Convolutional block attention module},
+	author={Woo, Sanghyun and Park, Jongchan and Lee, Joon-Young and Kweon, In So},
+	booktitle={Proceedings of the European conference on computer vision (ECCV)},
+	pages={3--19},
+	year={2018}
+}
+
+@article{
+	YazdaniSarvi-825,
+	Author = {Yazdani, Mobin and Sarvi, Majid and Bagloee, Saeed Asadi and Nassir, Neema and Price, Jeff and Parineh, Hossein},
+	Title = {Intelligent vehicle pedestrian light (IVPL): A deep reinforcement learning approach for traffic signal control},
+	Journal = {Transportation Research Part C: Emerging Technologies},
+	Volume = {149},
+	Pages = {103991},
+	Year = {2023} }
+	
+@article{Zheng2015,
+	author = {Zheng, Yu},
+	year = {2015},
+	month = {05},
+	pages = {1-41},
+	title = {Trajectory Data Mining: An Overview},
+	volume = {6},
+	journal = {ACM Transactions on Intelligent Systems and Technology}
+}
+
+@ARTICLE{Wang2022,
+	author={Wang, Senzhang and Cao, Jiannong and Yu, Philip S.},
+	journal={IEEE Transactions on Knowledge and Data Engineering}, 
+	title={Deep Learning for Spatio-Temporal Data Mining: A Survey}, 
+	year={2022},
+	volume={34},
+	number={8},
+	pages={3681-3700},
+	keywords={Machine learning;Data mining;Trajectory;Data models;Task analysis;Meteorology;Analytical models;Deep learning;spatio-temporal data;data mining}
+}
+
+@article{Amigo2021,
+	author = {Amigo, Daniel and Sánchez Pedroche, David and Garcia, Jesus and Molina, José},
+	year = {2021},
+	month = {10},
+	pages = {155014772110507},
+	title = {Review and classification of trajectory summarisation algorithms: From compression to segmentation},
+	volume = {17},
+	journal = {International Journal of Distributed Sensor Networks}
+}
+
+
+
+@article{Graser2024,
+	author = {Graser, Anita and Jalali, Anahid and Lampert, Jasmin and Weißenfeld, Axel and Janowicz, Krzysztof},
+	year = {2024},
+	month = {05},
+	pages = {115-147},
+	title = {MobilityDL: a review of deep learning from trajectory data},
+	volume = {29},
+	journal = {GeoInformatica}
+}
+
+@Article{s18113741,
+	AUTHOR = {Yang, Xue and Stewart, Kathleen and Tang, Luliang and Xie, Zhong and Li, Qingquan},
+	TITLE = {A Review of GPS Trajectories Classification Based on Transportation Mode},
+	JOURNAL = {Sensors},
+	VOLUME = {18},
+	YEAR = {2018},
+	NUMBER = {11},
+	ARTICLE-NUMBER = {3741},
+	PubMedID = {30400204},
+	ISSN = {1424-8220}
+}
+
+@article{Prelipcean04072017,
+	title={Transportation mode detection--an in-depth review of applicability and reliability},
+	author={Prelipcean, Adrian C and Gid{\'o}falvi, Gy{\"o}z{\"o} and Susilo, Yusak O},
+	journal={Transport reviews},
+	volume={37},
+	number={4},
+	pages={442--464},
+	year={2017},
+	publisher={Taylor \& Francis}
+}
+
+@inproceedings{Zheng2008,
+	title={Learning transportation mode from raw gps data for geographic applications on the web},
+	author={Zheng, Yu and Liu, Like and Wang, Longhao and Xie, Xing},
+	booktitle={Proceedings of the 17th international conference on World Wide Web},
+	pages={247--256},
+	year={2008}
+}
+
+
+@article{Zheng2010,
+	author = {Zheng, Yu and Chen, Yukun and Li, Quannan and Xie, Xing and Ma, Wei-Ying},
+	title = {Understanding transportation modes based on GPS data for web applications},
+	year = {2010},
+	issue_date = {January 2010},
+	publisher = {Association for Computing Machinery},
+	address = {New York, NY, USA},
+	volume = {4},
+	number = {1},
+	issn = {1559-1131},
+	month = jan,
+	articleno = {1},
+	numpages = {36}
+}
+
+@article{Tsui2006,
+	author = {Tsui, Sheung and Shalaby, Amer},
+	year = {2006},
+	month = {01},
+	pages = {38-45},
+	title = {Enhanced System for Link and Mode Identification for Personal Travel Surveys Based on Global Positioning Systems},
+	volume = {1972},
+	journal = {Transportation Research Record}
+}
+
+@article{Soleymani2017,
+	author = {Soleymani, Ali and Pennekamp, Frank and Dodge, Somayeh and Weibel, Robert},
+	year = {2017},
+	month = {02},
+	pages = {},
+	title = {Characterizing change points and continuous transitions in movement behaviors using wavelet decomposition},
+	volume = {8},
+	journal = {Methods in Ecology and Evolution}
+
+}
+
+@ARTICLE{Schüssler2009,
+	abbrev_source_title = {Transp. Res. Rec.},
+	copyright = {In Copyright - Non-Commercial Use Permitted},
+	year = {2009-01},
+	volume = {2105},
+	type = {Journal Article},
+	journal = {Transportation Research Record},
+	author = {Schüssler, Nadine and Axhausen, Kay W.},
+	size = {16 p. accepted version},
+	issn = {0361-1981},
+	language = {en},
+	publisher = {Transportation Research Board},
+	title = {Processing raw data from global positioning systems without additional information},
+	PAGES = {28 - 36}
+}
+
+@article{GONG2014557,
+	title = {Deriving Personal Trip Data from GPS Data: A Literature Review on the Existing Methodologies},
+	journal = {Procedia - Social and Behavioral Sciences},
+	volume = {138},
+	pages = {557-565},
+	year = {2014},
+	note = {The 9th International Conference on Traffic and Transportation Studies (ICTTS 2014)},
+	issn = {1877-0428},
+	author = {Lei Gong and Takayuki Morikawa and Toshiyuki Yamamoto and Hitomi Sato}
+}
+
+@article{Gurarie2009,
+	author = {Gurarie, Eliezer and Andrews, Russel and Laidre, Kristin},
+	year = {2009},
+	month = {06},
+	pages = {395-408},
+	title = {A novel method for identifying behavioural changes in animal movement data},
+	volume = {12},
+	journal = {Ecology letters}
+}
+
+@article{Dodge2012,
+	author = {Dodge, Somayeh and Laube, Patrick and Weibel, Robert},
+	year = {2012},
+	month = {01},
+	pages = {1563-1588},
+	title = {Movement Similarity Assessment Using Symbolic Representation of Trajectories},
+	volume = {26},
+	journal = {International Journal of Geographical Information Science}
+}
+
+@article{Chung2005,
+	author = {Chung, Eui-Hwan and Shalaby, Amer},
+	year = {2005},
+	month = {10},
+	pages = {381-401},
+	title = {A Trip Reconstruction Tool for GPS-based Personal Travel Surveys},
+	volume = {28},
+	journal = {Transportation Planning and Technology}
+}
+
+
+@inproceedings{Palma2008,
+	title={A clustering-based approach for discovering interesting places in trajectories},
+	author={Palma, Andrey Tietbohl and Bogorny, Vania and Kuijpers, Bart and Alvares, Luis Otavio},
+	booktitle={Proceedings of the 2008 ACM symposium on Applied computing},
+	pages={863--868},
+	year={2008}
+}
+
+@inproceedings{Alvares2007,
+	author = {Alvares, Luis and Bogorny, Vania and Kuijpers, Bart and Macedo, Jose and Moelans, Bart and Vaisman, Alejandro},
+	year = {2007},
+	month = {11},
+	pages = {22},
+	title = {A Model for Enriching Trajectories with Semantic Geographical Information},
+	journal = {Proceedings of the 15th Annual ACM International Symposium on Advances in Geographic Information Systems}
+}
+
+@article{Das2016,
+	author = {Das, Rahul Deb and Winter, Stephan},
+	year = {2016},
+	month = {11},
+	pages = {207},
+	title = {Detecting Urban Transport Modes Using a Hybrid Knowledge Driven Framework from GPS Trajectory},
+	volume = {5},
+	journal = {International Journal of Geo-Information}
+}
+
+@article{Thierry2013,
+	author = {Thierry, Benoit and Chaix, Basile and Kestens, Yan},
+	year = {2013},
+	month = {03},
+	pages = {14},
+	title = {Detecting activity locations from raw GPS data: A novel kernel-based algorithm},
+	volume = {12},
+	journal = {International journal of health geographics}
+}
+
+@article{Thiebault2013,
+	author = {Thiebault, Andréa and Tremblay, Yann},
+	year = {2013},
+	month = {06},
+	pages = {},
+	title = {Splitting animal trajectories into fine-scale behaviorally consistent movement units: Breaking points relate to external stimuli in a foraging seabird},
+	volume = {67},
+	journal = {Behavioral Ecology and Sociobiology}
+}
+
+
+@article{Buchin2011,
+	title={Segmenting trajectories: A framework and algorithms using spatiotemporal criteria},
+	author={Buchin, Maike and Driemel, Anne and Van Kreveld, Marc J and Sacrist{\'a}n, Vera},
+	journal={Journal of Spatial Information Science},
+	volume={3},
+	pages={33--63},
+	year={2011},
+	publisher={The National Center for Geographic Information and Analysis (NCGIA)}
+}
+
+@inproceedings{Soleymani2014,
+	title={Capability of movement features extracted from GPS trajectories for the classification of fine-grained behaviors},
+	author={Soleymani, Ali and van Loon, Emiel E and Weibel, Robert},
+	year={2014},
+	organization={AGILE}
+}
+
+@article{Soleymani2014inte,
+	author = {Soleymani, Ali and Cachat, Jonathan and Robinson, Kyle and Dodge, Somayeh and Kalueff, Allan and Weibel, Robert},
+	year = {2014},
+	month = {06},
+	pages = {},
+	title = {Integrating cross-scale analysis in the spatial and temporal domains for classification of behavioral movement},
+	volume = {8},
+	journal = {Journal of Spatial Information Science}
+}
+
+@article{Dodge2009,
+	author = {Dodge, Somayeh and Weibel, Robert and Forootan, Ehsan},
+	year = {2009},
+	month = {11},
+	pages = {419-434},
+	title = {Revealing the Physics of Movement: Comparing the Similarity of Movement Characteristics of Different Types of Moving Objects},
+	volume = {33},
+	journal = {Computers, Environment and Urban Systems}
+}
+
+@article{Jahangiri2015,
+	author = {Jahangiri, Arash},
+	year = {2015},
+	month = {10},
+	pages = {1-12},
+	title = {Applying Machine Learning Techniques to Transportation Mode Recognition Using Mobile Phone Sensor Data},
+	journal = {IEEE Transactions on Intelligent Transportation Systems}
+}
+
+
+@inproceedings{Xiaolu2017,
+	title={Learning transportation mode choice for context-aware services with directed-graph-guided fused lasso from gps trajectory data},
+	author={Zhu, Xiaolu and Li, Jinglin and Liu, Zhihan and Yang, Fangchun},
+	booktitle={2017 IEEE International Conference on Web Services (ICWS)},
+	pages={692--699},
+	year={2017},
+	organization={IEEE}
+}
+
+
+@article{Xiao2015,
+	author = {Xiao, Guangnian and Juan, Zhicai and Zhang, Chunqin},
+	year = {2015},
+	month = {11},
+	pages = {},
+	title = {Travel mode detection based on GPS track data and Bayesian networks},
+	volume = {54},
+	journal = {Computers, Environment and Urban Systems}
+}
+
+@article{Bantis2017,
+	author = {Bantis, Thanos and Haworth, James},
+	year = {2017},
+	month = {07},
+	pages = {286-309},
+	title = {Who you are is how you travel: A framework for transportation mode detection using individual and environmental characteristics},
+	volume = {80},
+	journal = {Transportation Research Part C: Emerging Technologies}
+
+}
+
+
+@inproceedings{Wang2021,
+	title={Locomotion and transportation Mode Recognition from GPS and radio signals: Summary of SHL Challenge 2021},
+	author={Wang, Lin and Ciliberto, Mathias and Gjoreski, Hristijan and Lago, Paula and Murao, Kazuya and Okita, Tsuyoshi and Roggen, Daniel},
+	booktitle={Adjunct Proceedings of the 2021 ACM International Joint Conference on Pervasive and Ubiquitous Computing and Proceedings of the 2021 ACM International Symposium on Wearable Computers},
+	pages={412--422},
+	year={2021}
+}
+
+
+@inproceedings{Endo2016,
+	title={Deep feature extraction from trajectories for transportation mode estimation},
+	author={Endo, Yuki and Toda, Hiroyuki and Nishida, Kyosuke and Kawanobe, Akihisa},
+	booktitle={Pacific-Asia Conference on Knowledge Discovery and Data Mining},
+	pages={54--66},
+	year={2016},
+	organization={Springer}
+}
+
+@article{Chen2020,
+	author = {Chen, Xiang and Liu, Yuanchang and Achuthan, Kamalasudhan and Zhang, Xinyu},
+	year = {2020},
+	month = {12},
+	pages = {108182},
+	title = {A ship movement classification based on Automatic Identification System (AIS) data using Convolutional Neural Network},
+	volume = {218},
+	journal = {Ocean Engineering}
+
+}
+
+@article{Yang2022,
+	author = {Yang, Tianyu and Wang, Xin and Liu, Zhengjiang},
+	year = {2022},
+	month = {01},
+	pages = {84},
+	title = {Ship Type Recognition Based on Ship Navigating Trajectory and Convolutional Neural Network},
+	volume = {10},
+	journal = {Journal of Marine Science and Engineering}
+
+}
+
+@inproceedings{jiang2017,
+	author = {Jiang, Zhuxi and Zheng, Yin and Tan, Huachun and Tang, Bangsheng and Zhou, Hanning},
+	title = {Variational deep embedding: an unsupervised and generative approach to clustering},
+	year = {2017},
+	isbn = {9780999241103},
+	publisher = {AAAI Press},
+	booktitle = {Proceedings of the 26th International Joint Conference on Artificial Intelligence},
+	pages = {1965–1972},
+	numpages = {8},
+	location = {Melbourne, Australia},
+	series = {IJCAI'17}
+}
+
+
+@inproceedings{Yang7780925,
+	title={Joint unsupervised learning of deep representations and image clusters},
+	author={Yang, Jianwei and Parikh, Devi and Batra, Dhruv},
+	booktitle={Proceedings of the IEEE conference on computer vision and pattern recognition},
+	pages={5147--5156},
+	year={2016}
+}
+
+@article{Wang2017Liu,
+	author = {Wang, Hao and LIU, GaoJun and DUAN, Jianyong and Zhang, Lei},
+	year = {2017},
+	month = {05},
+	pages = {1132-1135},
+	title = {Detecting Transportation Modes Using Deep Neural Network},
+	volume = {E100.D},
+	journal = {IEICE Transactions on Information and Systems}
+}
+
+
+@article{rao2020lstm,
+	author       = {Jinmeng Rao and
+	Song Gao and
+	Yuhao Kang and
+	Qunying Huang},
+	title        = {LSTM-TrajGAN: {A} Deep Learning Approach to Trajectory Privacy Protection},
+	journal      = {CoRR},
+	volume       = {abs/2006.10521},
+	year         = {2020},
+}
+
+@inproceedings{Zhang2020,
+	author = {Zhang, Liming and Zhao, Liang and Pfoser, Dieter},
+	title = {Factorized deep generative models for end-to-end trajectory generation with spatiotemporal validity constraints},
+	year = {2022},
+	isbn = {9781450395298},
+	publisher = {Association for Computing Machinery},
+	address = {New York, NY, USA},
+	booktitle = {Proceedings of the 30th International Conference on Advances in Geographic Information Systems},
+	articleno = {59},
+	numpages = {12},
+	keywords = {variational autoencoders, spatiotemporal-validity constraint, end-to-end trajectory generation, deep generative models},
+	location = {Seattle, Washington},
+	series = {SIGSPATIAL '22}
+	
+}
+
+
+@inproceedings{Grum2023,
+	title={Learning representations by crystallized back-propagating errors},
+	author={Grum, Marcus},
+	booktitle={International Conference on Artificial Intelligence and Soft Computing},
+	pages={78--100},
+	year={2023},
+	organization={Springer}
+}
+
+
+@article{wang2024,
+	author = {王语涵 and 孙未未 and 卢霖统},
+	title = {融合GNN和注意力增强LSTM的轨迹相似度计算方法},
+	journal = {小型微型计算机系统},
+	volume = {45},
+	number = {11},
+	pages = {2561-2568},
+	year = {2024},
+	issn = {1000-1220}
+}    
+
+
+@inproceedings{Shi2015,
+	author = {SHI, Xingjian and Chen, Zhourong and Wang, Hao and Yeung, Dit-Yan and Wong, Wai-kin and WOO, Wang-chun},
+	booktitle = {Advances in Neural Information Processing Systems},
+	pages = {},
+	title = {Convolutional LSTM Network: A Machine Learning Approach for Precipitation Nowcasting},
+	volume = {28},
+	year = {2015}
+}
+
+@article{Chung2014,
+	author       = {Junyoung Chung and
+	{\c{C}}aglar G{\"{u}}l{\c{c}}ehre and
+	KyungHyun Cho and
+	Yoshua Bengio},
+	title        = {Empirical Evaluation of Gated Recurrent Neural Networks on Sequence
+	Modeling},
+	journal      = {CoRR},
+	volume       = {abs/1412.3555},
+	year         = {2014}
+}
+
+@article{Lecun1998,
+	author = {Lecun, Yann and Bottou, Leon and Bengio, Y. and Haffner, Patrick},
+	year = {1998},
+	month = {12},
+	pages = {2278 - 2324},
+	title = {Gradient-Based Learning Applied to Document Recognition},
+	volume = {86},
+	journal = {Proceedings of the IEEE}
+}
+
+@article{Vaswani2017,
+	title={Attention is all you need},
+	author={Vaswani, Ashish and Shazeer, Noam and Parmar, Niki and Uszkoreit, Jakob and Jones, Llion and Gomez, Aidan N and Kaiser, {\L}ukasz and Polosukhin, Illia},
+	journal={Advances in neural information processing systems},
+	volume={30},
+	year={2017}
+}
+
+
+@article{
+	TianGao-817,
+	Author = {Tian, Fei and Gao, Bin and Cui, Qing and Chen, Enhong and Liu, Tie-Yan},
+	Title = {Learning Deep Representations for Graph Clustering},
+	Journal = {Proceedings of the AAAI Conference on Artificial Intelligence},
+	Volume = {28},
+	Number = {1},
+	Year = {2014} }
+	
+
+@article{michelucci2022,
+	author       = {Umberto Michelucci},
+	title        = {An Introduction to Autoencoders},
+	journal      = {CoRR},
+	volume       = {abs/2201.03898},
+	year         = {2022}
+}
+
+
+@article{contrastiveclustering, 
+	title={Contrastive Clustering}, 
+	volume={35}, 
+	number={10}, 
+	journal={Proceedings of the AAAI Conference on Artificial Intelligence}, 
+	author={Li, Yunfan and Hu, Peng and Liu, Zitao and Peng, Dezhong and Zhou, Joey Tianyi and Peng, Xi}, 
+	year={2021}, 
+	month={May}, 
+	pages={8547-8555} }
+
+@inproceedings{WeiZheng-853,
+	title={Intellilight: A reinforcement learning approach for intelligent traffic light control},
+	author={Wei, Hua and Zheng, Guanjie and Yao, Huaxiu and Li, Zhenhui},
+	booktitle={Proceedings of the 24th ACM SIGKDD international conference on knowledge discovery \& data mining},
+	pages={2496--2505},
+	year={2018}
+}
+
+	
+@article{
+	ZhangIshikawa-854,
+	Author = {Zhang, Rusheng and Ishikawa, Akihiro and Wang, Wenli and Striner, Benjamin and Tonguz, Ozan K.},
+	Title = {Using Reinforcement Learning With Partial Vehicle Detection for Intelligent Traffic Signal Control},
+	Journal = {IEEE Transactions on Intelligent Transportation Systems},
+	Volume = {22},
+	Number = {1},
+	Pages = {404-415},
+	Year = {2021} }
+	
+@article{
+	MoLi-855,
+	Author = {Mo, Zhaobin and Li, Wangzhi and Fu, Yongjie and Ruan, Kangrui and Di, Xuan},
+	Title = {CVLight: Decentralized learning for adaptive traffic signal control with connected vehicles},
+	Journal = {Transportation Research Part C: Emerging Technologies},
+	Volume = {141},
+	Pages = {103728},
+	Year = {2022} }
+
+@article{wei2024adaptive,
+	title={Adaptive marine traffic behaviour pattern recognition based on multidimensional dynamic time warping and DBSCAN algorithm},
+	author={Wei, Zhaokun and Gao, Yaning and Zhang, Xiaoju and Li, Xiaojun and Han, Zhifeng},
+	journal={Expert Systems with Applications},
+	volume={238},
+	pages={122229},
+	year={2024}
+}
+
+@article{LongZou-856,
+	title={Deep reinforcement learning for transit signal priority in a connected environment},
+	author={Long, Meng and Zou, Xiexin and Zhou, Yue and Chung, Edward},
+	journal={Transportation Research Part C: Emerging Technologies},
+	volume={142},
+	pages={103814},
+	year={2022},
+	publisher={Elsevier}
+}
+
+@article{
+	songli-857,
+	Author = {Song, Li and Fan, Wei David},
+	Title = {Performance of State-Shared Multiagent Deep Reinforcement Learning Controlled Signal Corridor with Platooning-Based CAVs},
+	Journal = {Journal of Transportation Engineering, Part A: Systems},
+	Volume = {149},
+	Number = {8},
+	Pages = {04023072},
+	Year = {2023} }
+	
+@article{
+	ZhangGuo-859,
+	Author = {Zhang, Zhao and Guo, Mengdi and Fu, Daocheng and Mo, Lei and Zhang, Siyao},
+	Title = {Traffic signal optimization for partially observable traffic system and low penetration rate of connected vehicles},
+	Journal = {Computer‐Aided Civil and Infrastructure Engineering},
+	Volume = {37},
+	Pages = {2070 - 2092},
+	Year = {2022} }
+
+@article{karbasi2024,
+	title={Exploring the impact of traffic signal control and connected and automated vehicles on intersections safety: A deep reinforcement learning approach},
+	author={Karbasi, Amir Hossein and Yang, Hao and Razavi, Saiedeh},
+	journal={arXiv preprint arXiv:2405.19236},
+	year={2024}
+}
+
+@article{
+	Yang-826,
+	Author = {Yang, Shantian},
+	Title = {Hierarchical graph multi-agent reinforcement learning for traffic signal control},
+	Journal = {Information Sciences},
+	Volume = {634},
+	Pages = {55-72},
+	Year = {2023} }
+	
+@article{
+	LiangDu-830,
+	Author = {Liang, Xiaoyuan and Du, Xunsheng and Wang, Guiling and Han, Zhu},
+	Title = {A Deep Reinforcement Learning Network for Traffic Light Cycle Control},
+	Journal = {IEEE Transactions on Vehicular Technology},
+	Volume = {68},
+	Number = {2},
+	Pages = {1243-1253},
+	Year = {2019} }
+
+
+@article{DucrocqFarhi-861,
+	title={Deep reinforcement Q-learning for intelligent traffic signal control with partial detection},
+	author={Ducrocq, Romain and Farhi, Nadir},
+	journal={International journal of intelligent transportation systems research},
+	volume={21},
+	number={1},
+	pages={192--206},
+	year={2023},
+	publisher={Springer}
+}
+
+@article{
+	ZhaoYe-838,
+	Author = {Zhao, Wupan and Ye, Yutong and Ding, Jiepin and Wang, Ting and Wei, Tongquan and Chen, Mingsong},
+	Title = {IPDALight: Intensity- and phase duration-aware traffic signal control based on Reinforcement Learning},
+	Journal = {Journal of Systems Architecture},
+	Volume = {123},
+	Pages = {102374},
+	Year = {2022} }
+	
+@ARTICLE{Maoli2023,
+	author={Mao, Feng and Li, Zhiheng and Li, Li},
+	journal={IEEE Intelligent Transportation Systems Magazine}, 
+	title={A Comparison of Deep Reinforcement Learning Models for Isolated Traffic Signal Control}, 
+	year={2023},
+	volume={15},
+	number={1},
+	pages={160-180},
+	ISSN={1941-1197},
+	month={Jan}}
+	
+@article{Yau2017,
+	author = {Yau, Kok-Lim Alvin and Qadir, Junaid and Khoo, Hooi Ling and Ling, Mee Hong and Komisarczuk, Peter},
+	title = {A Survey on Reinforcement Learning Models and Algorithms for Traffic Signal Control},
+	year = {2017},
+	issue_date = {May 2018},
+	publisher = {Association for Computing Machinery},
+	address = {New York, NY, USA},
+	volume = {50},
+	number = {3},
+	issn = {0360-0300},
+	journal = {ACM Comput. Surv.},
+	month = jun,
+	articleno = {34},
+	numpages = {38}
+}
+
+@inproceedings{Wei2018,
+	author = {Wei, Hua and Zheng, Guanjie and Yao, Huaxiu and Li, Zhenhui},
+	title = {IntelliLight: A Reinforcement Learning Approach for Intelligent Traffic Light Control},
+	year = {2018},
+	isbn = {9781450355520},
+	publisher = {Association for Computing Machinery},
+	address = {New York, NY, USA},
+	booktitle = {Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery \& Data Mining},
+	pages = {2496–2505},
+	numpages = {10},
+	keywords = {reinforcement learning, traffic light control},
+	location = {London, United Kingdom},
+	series = {KDD '18}
+}
+
+
+@techreport{Webster-842,
+	title={Traffic signal settings},
+	author={Webster, Fo Vo},
+	year={1958}
+}
+
+@book{mannering2012,
+	title={Principles of Highway Engineering and Traffic Analysis},
+	author={Mannering, F.L. and Washburn, S.S.},
+	isbn={9781118120149},
+	lccn={2011053436},
+	year={2012},
+	publisher={Wiley}
+}
+
+@ARTICLE{Papageorgiou2003,
+	author={Papageorgiou, M. and Diakaki, C. and Dinopoulou, V. and Kotsialos, A. and Yibing Wang},
+	journal={Proceedings of the IEEE}, 
+	title={Review of road traffic control strategies}, 
+	year={2003},
+	volume={91},
+	number={12},
+	pages={2043-2067},
+	keywords={Traffic control;Communication system traffic control;Roads;Degradation;Control systems;Vehicles;Economic forecasting;Throughput;Intelligent transportation systems;Delay}
+}
+
+@book{soap1979soap,
+	title={SOAP: Signal Operations Analysis Package},
+	author={University of Florida. Transportation Research Center and United States. Federal Highway Administration and Florida. Department of Transportation},
+	number={第 1 卷},
+	series={Implementation package ; 79-9},
+	year={1979},
+	publisher={Department of Transportation, Federal Highway Administration}
+}
+
+	
+@techreport{HuntRobertson-831,
+	title={SCOOT-a traffic responsive method of coordinating signals},
+	author={Hunt, PB and Robertson, DI and Bretherton, RD and Winton, RI},
+	year={1981}
+}
+
+@article{
+	SimsDobinson-828,
+	Author = {Sims, A. G. and Dobinson, K. W.},
+	Title = {The Sydney coordinated adaptive traffic (SCAT) system philosophy and benefits},
+	Journal = {IEEE Transactions on Vehicular Technology},
+	Volume = {29},
+	Number = {2},
+	Pages = {130-137},
+	Year = {1980} }
+
+
+@article{Stevanovic2010,
+	title={Adaptive traffic control systems: domestic and foreign state of practice-a synthesis of highway practice},
+	author={Stavanovic, A},
+	journal={National Cooperative Highway Research Program},
+	year={2010}
+}
+
+
+@article{Wei2019,
+	title={A survey on traffic signal control methods},
+	author={Wei, Hua and Zheng, Guanjie and Gayah, Vikash and Li, Zhenhui},
+	journal={arXiv preprint arXiv:1904.08117},
+	year={2019}
+}
+
+
+@article{Dion2004,
+	title={Evaluation of potential transit signal priority benefits along a fixed-time signalized arterial},
+	author={Dion, Francois and Rakha, Hesham and Zhang, Yihua},
+	journal={Journal of transportation engineering},
+	volume={130},
+	number={3},
+	pages={294--303},
+	year={2004},
+	publisher={American Society of Civil Engineers}
+}
+
+
+@article{Gartner2002,
+	author = {Gartner, Nathan and Pooran, Farhad and Andrews, Christina},
+	year = {2002},
+	month = {01},
+	pages = {148-156},
+	title = {Optimized Policies for Adaptive Control Strategy in Real-Time Traffic Adaptive Control Systems: Implementation and Field Testing},
+	volume = {1811},
+	journal = {Transportation Research Record}
+}
+
+
+@techreport{Zegeer1985PedestrianSA,
+	title={Pedestrian signalization alternatives},
+	author={Zegeer, Charles V and Opiela, Kenneth S and Cynecki, Michael J and Fegan, John C and others},
+	year={1985},
+	institution={United States. Federal Highway Administration. Office of Safety and Traffic~…}
+}
+
+
+@techreport{KoonceRodegerdts-827,
+	title={Traffic signal timing manual},
+	author={Koonce, Peter and others},
+	year={2008},
+	institution={United States. Federal Highway Administration}
+}
+	
+@article{Zhao2024,
+	author = {Zhao, Haiyan and Dong, Chengcheng and Cao, Jian and Chen, Qingkui},
+	year = {2024},
+	month = {07},
+	pages = {108100},
+	title = {A survey on deep reinforcement learning approaches for traffic signal control},
+	volume = {133},
+	journal = {Engineering Applications of Artificial Intelligence}
+}
+
+@article{
+	AbdulhaiPringle-834,
+	Author = {Abdulhai, Baher and Pringle, Rob and Karakoulas, Grigoris},
+	Title = {Reinforcement Learning for True Adaptive Traffic Signal Control},
+	Journal = {Journal of Transportation Engineering},
+	Volume = {129},
+	Pages = {{}},
+	Year = {2003} }
+
+@book{Sutton2018,
+	author = {Sutton, Richard S. and Barto, Andrew G.},
+	title = {Reinforcement Learning: An Introduction},
+	year = {2018},
+	isbn = {0262039249},
+	publisher = {A Bradford Book},
+	address = {Cambridge, MA, USA}
+}
+
+@article{Mnih2015HumanlevelCT,
+	title={Human-level control through deep reinforcement learning},
+	author={Volodymyr Mnih and Koray Kavukcuoglu and David Silver and Andrei A. Rusu and Joel Veness and Marc G. Bellemare and Alex Graves and Martin A. Riedmiller and Andreas Kirkeby Fidjeland and Georg Ostrovski and Stig Petersen and Charlie Beattie and Amir Sadik and Ioannis Antonoglou and Helen King and Dharshan Kumaran and Daan Wierstra and Shane Legg and Demis Hassabis},
+	journal={Nature},
+	year={2015},
+	volume={518},
+	pages={529-533}
+}
+
+
+@ARTICLE{Li2016,
+	author={Li, Li and Lv, Yisheng and Wang, Fei-Yue},
+	journal={IEEE/CAA Journal of Automatica Sinica}, 
+	title={Traffic signal timing via deep reinforcement learning}, 
+	year={2016},
+	volume={3},
+	number={3},
+	pages={247-254}}
+
+
+@article{Schaul2016,
+	title={Prioritized experience replay},
+	author={Schaul, Tom and Quan, John and Antonoglou, Ioannis and Silver, David},
+	journal={arXiv preprint arXiv:1511.05952},
+	year={2015}
+}
+
+@ARTICLE{Liang2019,
+	author={Liang, Xiaoyuan and Du, Xunsheng and Wang, Guiling and Han, Zhu},
+	journal={IEEE Transactions on Vehicular Technology}, 
+	title={A Deep Reinforcement Learning Network for Traffic Light Cycle Control}, 
+	year={2019},
+	volume={68},
+	number={2},
+	pages={1243-1253},
+	keywords={Reinforcement learning;Deep learning;Real-time systems;Control systems;Roads;Computational modeling;Adaptation models;Reinforcement learning;deep learning;traffic light control;vehicular network}
+}
+
+
+@inproceedings{Wang2016,
+	title={Dueling network architectures for deep reinforcement learning},
+	author={Wang, Ziyu and Schaul, Tom and Hessel, Matteo and Hasselt, Hado and Lanctot, Marc and Freitas, Nando},
+	booktitle={International conference on machine learning},
+	pages={1995--2003},
+	year={2016},
+	organization={PMLR}
+}
+
+
+@article{genders2016,
+	title={Using a deep reinforcement learning agent for traffic signal control},
+	author={Genders, Wade and Razavi, Saiedeh},
+	journal={arXiv preprint arXiv:1611.01142},
+	year={2016}
+}
+
+
+@inproceedings{mnih2016,
+	title={Asynchronous methods for deep reinforcement learning},
+	author={Mnih, Volodymyr and Badia, Adria Puigdomenech and Mirza, Mehdi and Graves, Alex and Lillicrap, Timothy and Harley, Tim and Silver, David and Kavukcuoglu, Koray},
+	booktitle={International conference on machine learning},
+	pages={1928--1937},
+	year={2016},
+	organization={PmLR}
+}
+
+
+@article{lillicrap2019,
+	title={Continuous control with deep reinforcement learning},
+	author={Lillicrap, Timothy P and Hunt, Jonathan J and Pritzel, Alexander and Heess, Nicolas and Erez, Tom and Tassa, Yuval and Silver, David and Wierstra, Daan},
+	journal={arXiv preprint arXiv:1509.02971},
+	year={2015}
+}
+
+@article{sutton1999policy,
+  title={Policy gradient methods for reinforcement learning with function approximation},
+  author={Sutton, Richard S and McAllester, David and Singh, Satinder and Mansour, Yishay},
+  journal={Advances in neural information processing systems},
+  volume={12},
+  year={1999}
+}
+
+@ARTICLE{Wu2020,
+	author={Wu, Tong and Zhou, Pan and Liu, Kai and Yuan, Yali and Wang, Xiumin and Huang, Huawei and Wu, Dapeng Oliver},
+	journal={IEEE Transactions on Vehicular Technology}, 
+	title={Multi-Agent Deep Reinforcement Learning for Urban Traffic Light Control in Vehicular Networks}, 
+	year={2020},
+	volume={69},
+	number={8},
+	pages={8243-8256},
+	keywords={Reinforcement learning;Heuristic algorithms;Computer science;Vehicle dynamics;Training;Process control;Internet of Things;Traffic light control;deep reinforcement learning;deep deterministic policy gradient algorithm;markov decision process;vehicular network}
+}
+	
+@INPROCEEDINGS{Zhang2021,
+	author={Zhang, Yunchang and Fricker, Jon},
+	booktitle={2021 7th International Conference on Models and Technologies for Intelligent Transportation Systems (MT-ITS)}, 
+	title={Investigating Smart Traffic Signal Controllers at Signalized Crosswalks: A Reinforcement Learning Approach}, 
+	year={2021},
+	volume={},
+	number={},
+	pages={1-6},
+	ISSN={},
+	month={June},}
+
+@article{Helbing1995,
+	title={Social force model for pedestrian dynamics},
+	volume={51},
+	ISSN={1095-3787},
+	number={5},
+	journal={Physical Review E},
+	publisher={American Physical Society (APS)},
+	author={Helbing, Dirk and Molnár, Péter},
+	year={1995},
+	month=may, pages={4282–4286} }
+
+@article{GAWANDE20232438,
+	title = {Real-Time Deep Learning Approach for Pedestrian Detection and Suspicious Activity Recognition},
+	journal = {Procedia Computer Science},
+	volume = {218},
+	pages = {2438-2447},
+	year = {2023},
+	note = {International Conference on Machine Learning and Data Engineering},
+	issn = {1877-0509},
+	author = {Ujwalla Gawande and Kamal Hajari and Yogesh Golhar}
+}
+
+@techreport{GB50688-2011,
+	author       = {中华人民共和国住房和城乡建设部},
+	title        = {城市道路交通设施设计规范},
+	type         = {S},
+	number       = {GB 50688-2011},
+	year         = {2011},
+	publisher    = {中国计划出版社},
+	address      = {北京},
+	note         = {2019年局部修订},
+}
+
+@techreport{GB5768-2022,
+	author       = {国家市场监督管理总局 and 国家标准化管理委员会},
+	title        = {道路交通标志和标线},
+	type         = {S},
+	number       = {GB 5768-2022},
+	year         = {2022},
+	publisher    = {中国标准出版社},
+	address      = {北京},
+}
+
+@BOOK{NAP26432,
+	abstract = {"The HCM includes three printed volumes (Volumes 1-3) that can be purchased from the Transportation Research Board in print and electronic formats. Volume 4 is a free online resource that supports the rest of the manual. It includes: Supplemental chapters 25-38, providing additional details of the methodologies described in the Volume 1-3 chapters, example problems, and other resources; A technical reference library providing access to a significant portion of the research supporting HCM methods; Two applications guides demonstrating how the HCM can be applied to planning-level analysis and a variety of traffic operations applications; Interpretations, updates, and errata for the HCM (as they are developed); A discussion forum allowing HCM users to ask questions and collaborate on HCM-related matters; and Notifications of chapter updates, active discussions, and more via an optional e-mail notification feature."--Publisher.},
+	author = {{National Academies of Sciences, Engineering, and Medicine (U.S.). Transportation Research Board}},
+	address = {Washington, D.C.},
+	edition = {7th edition},
+	isbn = {9780309087667},
+	language = {eng},
+	publisher = {Transportation Research Board},
+	title = {Highway Capacity Manual: A Guide for Multimodal Mobility Analysis},
+	year = {2022}
+}
+
+@techreport{GB51439-2021,
+	author       = {国家市场监督管理总局 and 国家标准化管理委员会},
+	title        = {城市步行和自行车交通系统规划标准},
+	type         = {S},
+	number       = {GB/T 51439-2021},
+	year         = {2021},
+	publisher    = {中国标准出版社},
+	address      = {北京},
+}
+
+@techreport{TCITSA20-2022,
+	author       = {中国智能交通协会},
+	title        = {道路交叉路口交通信息全息采集系统通用技术条件},
+	type         = {S},
+	number       = {T/CITSA 20-2022},
+	year         = {2022},
+	publisher    = {中国智能交通协会},
+	address      = {北京},
+}
+
+
+@article{zhao2021,
+	title={What makes instance discrimination good for transfer learning?},
+	author={Zhao, Nanxuan and Wu, Zhirong and Lau, Rynson WH and Lin, Stephen},
+	journal={arXiv preprint arXiv:2006.06606},
+	year={2020}
+}
+
+@article{Pan2023,
+	title={Traffic light control with reinforcement learning},
+	author={Pan, Taoyu},
+	journal={arXiv preprint arXiv:2308.14295},
+	year={2023}
+}
+
+@Article{Micha2025,
+AUTHOR = {Michailidis, Panagiotis and Michailidis, Iakovos and Lazaridis, Charalampos Rafail and Kosmatopoulos, Elias},
+TITLE = {Traffic Signal Control via Reinforcement Learning: A Review on Applications and Innovations},
+JOURNAL = {Infrastructures},
+VOLUME = {10},
+YEAR = {2025},
+NUMBER = {5},
+ARTICLE-NUMBER = {114},
+ISSN = {2412-3811},
+ABSTRACT = {Traffic signal control plays a pivotal role in intelligent transportation systems, directly affecting urban mobility, congestion mitigation, and environmental sustainability. As traffic networks become more dynamic and complex, traditional strategies such as fixed-time and actuated control increasingly fall short in addressing real-time variability. In response, adaptive signal control—powered predominantly by reinforcement learning—has emerged as a promising data-driven solution for optimizing signal operations in evolving traffic environments. The current review presents a comprehensive analysis of high-impact reinforcement-learning-based traffic signal control methods, evaluating their contributions across numerous key dimensions: methodology type, multi-agent architectures, reward design, performance evaluation, baseline comparison, network scale, practical applicability, and simulation platforms. Through a systematic examination of the most influential studies, the review identifies dominant trends, unresolved challenges, and strategic directions for future research. The findings underscore the transformative potential of RL in enabling intelligent, responsive, and sustainable traffic management systems, marking a significant shift toward next-generation urban mobility solutions.}
+
+}
+
+
+@article{Anirudh2025,
+	title={A Constrained Multi-Agent Reinforcement Learning Approach to Autonomous Traffic Signal Control},
+	author={Satheesh, Anirudh and Powell, Keenan},
+	journal={arXiv preprint arXiv:2503.23626},
+	year={2025}
+}
+
+
+@article{wang2025,
+	title={VLMLight: Traffic Signal Control via Vision-Language Meta-Control and Dual-Branch Reasoning},
+	author={Wang, Maonan and Chen, Yirong and Pang, Aoyu and Cai, Yuxin and Chen, Chung Shue and Kan, Yuheng and Pun, Man-On},
+	journal={arXiv preprint arXiv:2505.19486},
+	year={2025}
+}
+
+@Article{Jung2024,
+AUTHOR = {Jung, Aram and Jo, Young and Oh, Cheol and Park, Jaehong and Yun, Dukgeun},
+TITLE = {A Multi-Agent Driving-Simulation Approach for Characterizing Hazardous Vehicle Interactions between Autonomous Vehicles and Manual Vehicles},
+JOURNAL = {Applied Sciences},
+VOLUME = {14},
+YEAR = {2024},
+NUMBER = {4},
+ARTICLE-NUMBER = {1468},
+ISSN = {2076-3417},
+ABSTRACT = {The advent of autonomous vehicles (AVs) in the traffic stream is expected to innovatively prevent crashes resulting from human errors in manually driven vehicles (MVs). However, substantial safety benefits due to AVs are not achievable quickly because the mixed-traffic conditions in which AVs and MVs coexist in the current road infrastructure will continue for a considerably long period of time. The purpose of this study is to develop a methodology to evaluate the driving safety of mixed car-following situations between AVs and MVs on freeways based on a multi-agent driving-simulation (MADS) technique. Evaluation results were used to answer the question ‘What road condition would make the mixed car-following situations hazardous?’ Three safety indicators, including the acceleration noise, the standard deviation of the lane position, and the headway, were used to characterize the maneuvering behavior of the mixed car-following pairs in terms of driving safety. It was found that the inter-vehicle safety of mixed pairs was poor when they drove on a road section with a horizontal curve length of 1000 m and downhill slope of 1% or 3%. A set of road sections were identified, using the proposed evaluation method, as hazardous conditions for mixed car-following pairs consisting of AVs and MVs. The outcome of this study will be useful for supporting the establishment of safer road environments and developing novel V2X-based trafficsafetyinformation content that enables the enhancement of mixed-traffic safety.}
+}
+
+
+@article{
+AslaniMesgari-851,
+   Author = {Aslani, Mohammad and Mesgari, Saadi and Seipel, Stefan and Wiering, Marco},
+   Title = {Developing adaptive traffic signal control by actor–critic and direct exploration methods},
+   Journal = {Proceedings of the Institution of Civil Engineers - Transport},
+   Volume = {172},
+   Pages = {289-298},
+   Year = {2018} }
+
+@article{
+EssaSayed-868,
+   Author = {Essa, Mohamed and Sayed, Tarek},
+   Title = {Self-learning adaptive traffic signal control for real-time safety optimization},
+   Journal = {Accident Analysis \& Prevention},
+   Volume = {146},
+   Pages = {105713},
+   Keywords = {Adaptive traffic signal control, Real-time safety optimization, Connected vehicles, Reinforcement learning, Traffic simulation, Real-time safety models},
+   Year = {2020} }
+
+
+@ARTICLE{Huang2024,
+  author={Huang, Hao and Hu, Zhiqun and Wang, Yueting and Lu, Zhaoming and Wen, Xiangming},
+  journal={IEEE Transactions on Intelligent Transportation Systems}, 
+  title={Intersec2vec-TSC: Intersection Representation Learning for Large-Scale Traffic Signal Control}, 
+  year={2024},
+  volume={25},
+  number={7},
+  pages={7044-7056},
+  keywords={Roads;Representation learning;Correlation;Automobiles;Trajectory;Deep reinforcement learning;Traffic control;Signal detection;Intersection network;network representation learning (NRL);attribute information;deep reinforcement learning (DRL);traffic signal control (TSC)}
+}
+
+
+@article{feng2025,
+	title={A survey of world models for autonomous driving},
+	author={Feng, Tuo and Wang, Wenguan and Yang, Yi},
+	journal={arXiv preprint arXiv:2501.11260},
+	year={2025}
+}
+
+
+@article{bacchiani2019,
+	title={Microscopic traffic simulation by cooperative multi-agent deep reinforcement learning},
+	author={Bacchiani, Giulio and Molinari, Daniele and Patander, Marco},
+	journal={arXiv preprint arXiv:1903.01365},
+	year={2019}
+}
+
+@ARTICLE{Bai2021,
+  author={Bai, Sen and Bai, Xin},
+  journal={IEEE Access}, 
+  title={A General Framework for Intersection Traffic Control With Backpressure Routing}, 
+  year={2021},
+  volume={9},
+  number={},
+  pages={102125-102136},
+  keywords={Topology;Roads;Laser radar;Transportation;Schedules;Optimal scheduling;Intersection control;backpressure routing;vehicular networks;conflict graph}
+}
+
+@article{Gholam2022,
+author = {Gholamhosseinian, Ashkan and Seitz, Jochen},
+year = {2022},
+month = {01},
+pages = {7937-7972},
+title = {A Comprehensive Survey on Cooperative Intersection Management for Heterogeneous Connected Vehicles},
+volume = {10},
+journal = {IEEE Access}
+}
+
+@article{WANG2021Wei,
+title = {A multi-agent based cellular automata model for intersection traffic control simulation},
+journal = {Physica A: Statistical Mechanics and its Applications},
+volume = {584},
+pages = {126356},
+year = {2021},
+issn = {0378-4371},
+author = {Jinghui Wang and Wei Lv and Yajuan Jiang and Shuangshuang Qin and Jiawei Li},
+keywords = {Cellular automata, Multi-agent system, Car-following, Lane-changing, Traffic signal strategy},
+abstract = {The transportation system is a complex system with multiple transportation elements. Therefore, how to simulate a complex transportation system is a difficult point in transportation research. The complex element in transportation can be regarded as a multi-agent system, based on this, this paper proposes a multi-agent based cellular automata model. Applying multi-agent theory to simulate complex elements in traffic, and due to the simplified rules and high simulation efficiency of cellular automata, the model can efficiently simulate complex traffic scenes. In the model, car-following and lane-changing rules applied to different traffic scenarios are proposed, and the model is used to simulate the fixed time strategy and induction control strategy of road intersections. The simulation results show that the traffic control effect under the induction control strategy is better than the traditional fixed time control strategy. In the induction control strategy, the average speed of the vehicle is faster, the travel time and the queue length are shorter, and the road congestion problem caused by saturated traffic volume can be effectively avoided.}
+}
+
+@inproceedings{Sangole2013,
+author = {Sangole, Jayant and Patil, G. and Tripathy, Debananda},
+year = {2013},
+month = {01},
+pages = {},
+title = {Agent-based Methodology for Simulation of Heterogeneous Traffic at Uncontrolled T-intersection Using Grid Based Cellular Automata}
+}
+
+@Inbook{Clarke2014,
+	author={Clarke, Keith C.},
+	editor={Fischer, Manfred M.	and Nijkamp, Peter},
+	title={Cellular Automata and Agent-Based Models},
+	bookTitle={Handbook of Regional Science},
+	year={2014},
+	publisher={Springer Berlin Heidelberg},
+	address={Berlin, Heidelberg},
+	pages={1217--1233},
+	isbn={978-3-642-23430-9}
+}
+
+@Article{Zeinaly2023,
+AUTHOR = {Zeinaly, Zahra and Sojoodi, Mahdi and Bolouki, Sadegh},
+TITLE = {A Resilient Intelligent Traffic Signal Control Scheme for Accident Scenario at Intersections via Deep Reinforcement Learning},
+JOURNAL = {Sustainability},
+VOLUME = {15},
+YEAR = {2023},
+NUMBER = {2},
+ARTICLE-NUMBER = {1329},
+ISSN = {2071-1050},
+ABSTRACT = {Deep reinforcement learning methods have shown promising results in the development of adaptive traffic signal controllers. Accidents, weather conditions, or special events all have the potential to abruptly alter the traffic flow in real life. The traffic light must take immediate and appropriate action based on a reasonable understanding of the environment. In this way, traffic congestion would be prevented. In this paper, we develop a reliable controller for such a highly dynamic environment and investigate the resilience of these controllers to a variety of environmental disruptions, such as accidents. In this method, the agent is provided with a complete understanding of the environment by discretizing the intersection and modifying the state space. The proposed algorithm is independent of the location and time of accidents. If the location of the accident changes, the agent does not need to be retrained. The agent is trained using deep Q-learning and experience replay. The model is evaluated in the traffic microsimulator SUMO. The simulation results demonstrate that the proposed method is effective at shortening queues when there is disruption.}
+
+}
+
+
+@inproceedings{Wouter2020,
+	title={Scan: Learning to classify images without labels},
+	author={Van Gansbeke, Wouter and Vandenhende, Simon and Georgoulis, Stamatios and Proesmans, Marc and Van Gool, Luc},
+	booktitle={European conference on computer vision},
+	pages={268--285},
+	year={2020},
+	organization={Springer}
+}
+
+
+@article{Eom2020,
+author = {Eom, Myungeun and Kim, Byung-In},
+year = {2020},
+month = {09},
+pages = {50},
+title = {The traffic signal control problem for intersections: a review},
+volume = {12},
+journal = {European Transport Research Review}
+
+}
+
+@book{zegeer2002,
+	title={Pedestrian facilities users guide: Providing safety and mobility},
+	author={Zegeer, Charles V},
+	year={2002},
+	publisher={diane publishing}
+}
+
+
+@article{Hughes2000,
+author = {Hughes, Ronald and Huang, Herman and Zegeer, Charles and Cynecki, Michael},
+year = {2000},
+month = {01},
+pages = {32-39},
+title = {Automated Detection of Pedestrians in Conjunction with Standard Pedestrian Push Buttons at Signalized Intersections},
+volume = {1705},
+journal = {Transportation Research Record}
+
+}
+
+@article{Wang2023,
+author = {Wang, Jiawen and Chen, Hao and Hang, Jiayu and Xu, Mingjie and Han, Yin},
+year = {2023},
+month = {05},
+pages = {1-14},
+title = {A Signal Optimization Model of Adjacent Closely Spaced Intersections Which Optimizes Pedestrian Crossing},
+volume = {2023},
+journal = {Journal of Advanced Transportation}
+
+}
+
+@article{Ma2014,
+author = {Ma, Wanjing and Liu, Yue and Head, Larry},
+year = {2014},
+month = {12},
+pages = {},
+title = {Optimization of Pedestrian Phase Patterns at Signalized Intersections: A Multi-objective Approach},
+volume = {48},
+journal = {Journal of Advanced Transportation}
+
+}
+
+@article{Xiao2013,
+author = {Xiao, Mei and Zhang, Lei and Hou, Yiming and Chuan, Song},
+year = {2013},
+month = {11},
+pages = {1585-1592},
+title = {An Adaptive Pedestrians Crossing Signal Control System for Intersection},
+volume = {96},
+journal = {Procedia - Social and Behavioral Sciences}
+
+}
+
+@article{Zhang2021safe,
+  author={Zhang, Yi and Zhang, Yicheng and Su, Rong},
+  journal={IEEE Transactions on Intelligent Transportation Systems}, 
+  title={Pedestrian-Safety-Aware Traffic Light Control Strategy for Urban Traffic Congestion Alleviation}, 
+  year={2021},
+  volume={22},
+  number={1},
+  pages={178-193},
+  keywords={Safety;Mathematical model;Accidents;Optimization;Real-time systems;Data models;Intelligent transportation systems;Urban traffic light control;macroscopic pedestrian flow model;macroscopic vehicle flow model;mixed logical constraints;pedestrian violation;evolutionary algorithms}
+
+}
+  
+@Article{app9112335,
+AUTHOR = {Ahmed, Sarfraz and Huda, M. Nazmul and Rajbhandari, Sujan and Saha, Chitta and Elshaw, Mark and Kanarachos, Stratis},
+TITLE = {Pedestrian and Cyclist Detection and Intent Estimation for Autonomous Vehicles: A Survey},
+JOURNAL = {Applied Sciences},
+VOLUME = {9},
+YEAR = {2019},
+NUMBER = {11},
+ARTICLE-NUMBER = {2335},
+ISSN = {2076-3417},
+ABSTRACT = {As autonomous vehicles become more common on the roads, their advancement draws on safety concerns for vulnerable road users, such as pedestrians and cyclists. This paper presents a review of recent developments in pedestrian and cyclist detection and intent estimation to increase the safety of autonomous vehicles, for both the driver and other road users. Understanding the intentions of the pedestrian/cyclist enables the self-driving vehicle to take actions to avoid incidents. To make this possible, development of methods/techniques, such as deep learning (DL), for the autonomous vehicle will be explored. For example, the development of pedestrian detection has been significantly advanced using DL approaches, such as; Fast Region-Convolutional Neural Network (R-CNN) , Faster R-CNN and Single Shot Detector (SSD). Although DL has been around for several decades, the hardware to realise the techniques have only recently become viable. Using these DL methods for pedestrian and cyclist detection and applying it for the tracking, motion modelling and pose estimation can allow for a successful and accurate method of intent estimation for the vulnerable road users. Although there has been a growth in research surrounding the study of pedestrian detection using vision-based approaches, further attention should include focus on cyclist detection. To further improve safety for these vulnerable road users (VRUs), approaches such as sensor fusion and intent estimation should be investigated.}
+
+}
+
+@article{Farhat2025,
+title = {Pedestrian detection and tracking using an enhanced YOLOv9 model for automotive vehicles},
+journal = {Measurement},
+volume = {254},
+pages = {118009},
+year = {2025},
+issn = {0263-2241},
+author = {Wajdi Farhat and Olfa Ben Rhaiem and Hassene Faiedh and Chokri Souani},
+keywords = {Pedestrian detection, Autonomous vehicles, Deep learning, Yolo v9, DeepSORT},
+abstract = {Pedestrian detection in autonomous driving systems is challenging due to complex urban environments, where pedestrians often blend with surrounding objects, affecting detection accuracy. To address these challenges, this paper presents a novel multi-object tracking (MOT) model combining the YOLOv9 detection algorithm with DeepSORT tracking. Key improvements include replacing the Backbone’s RepNSCPELAN4 module with a CAM context enhancement module for better feature extraction from small or occluded pedestrians, integrating the AFF channel attention mechanism to resolve semantic and scale inconsistencies, and introducing the AKConv dynamic convolution for enhanced contextual information capture in dynamic scenes. We propose evaluating a public benchmark that integrates three datasets: KITTI, EuroCity, and BDD100K. The improved YOLOv9-DeepSORT model shows strong performance across different datasets. On the KITTI Dataset, the model achieved 98.12 % precision, 92.48 % recall, a mAP@0.50 of 95.73 %, and a mAP@0.5:0.95 of 90.68 %. Meanwhile, on the EuroCity Persons dataset, the results were 95.12 % precision, 90.55 % recall, a mAP@0.50 of 94.50 %, and a mAP@0.5:0.95 of 79.12 %. These results highlight the model’s effectiveness in different pedestrian detection and tracking scenarios, demonstrating improved performance in both urban and challenging environments.}
+}
+
+@article{zhang2025,
+title = {面向智能网联汽车的车路协同感知技术及发展趋势},
+journal = {自动化学报},
+volume = {51},
+number = {AAS-CN-2023-0575},
+pages = {233},
+year = {2025},
+issn = {0254-4156},
+author = {张新钰 and 卢毅果 and 高鑫 and 黄雨宁 and 刘华平 and 王云鹏 and 李骏},
+}
+
+@article{Capy2023,
+  title={Pedestrians and Cyclists’ Intention Estimation for the Purpose of Autonomous Driving},
+  author={Siméon Capy and Gentiane Venture and Pongsathorn Raksincharoensak},
+  journal={International Journal of Automotive Engineering},
+  volume={14},
+  number={1},
+  pages={10-19},
+  year={2023}
+}
+
+@article{Helbing_2000,
+	title={Simulating dynamical features of escape panic},
+	volume={407},
+	ISSN={1476-4687},
+	number={6803},
+	journal={Nature},
+	publisher={Springer Science and Business Media LLC},
+	author={Helbing, Dirk and Farkas, Illés and Vicsek, Tamás},
+	year={2000},
+	month=sep, pages={487–490} }
+
+@article{BLUE2001,
+	title={Cellular automata microsimulation for modeling bi-directional pedestrian walkways},
+	author={Blue, Victor J and Adler, Jeffrey L},
+	journal={Transportation Research Part B: Methodological},
+	volume={35},
+	number={3},
+	pages={293--312},
+	year={2001},
+	publisher={Elsevier}
+}
+
+
+@article{ASANO2010,
+	title={Microscopic pedestrian simulation model combined with a tactical model for route choice behaviour},
+	author={Asano, Miho and Iryo, Takamasa and Kuwahara, Masao},
+	journal={Transportation Research Part C: Emerging Technologies},
+	volume={18},
+	number={6},
+	pages={842--855},
+	year={2010},
+	publisher={Elsevier}
+}
+
+
+@article{shi2024,
+	title={Radar and camera fusion for object detection and tracking: A comprehensive survey},
+	author={Shi, Kun and He, Shibo and Shi, Zhenyu and Chen, Anjun and Xiong, Zehui and Chen, Jiming and Luo, Jun},
+	journal={IEEE Communications Surveys \& Tutorials},
+	year={2025},
+	publisher={IEEE}
+}
+
+@Article{Wei2022,
+	AUTHOR = {Wei, Zhiqing and Zhang, Fengkai and Chang, Shuo and Liu, Yangyang and Wu, Huici and Feng, Zhiyong},
+	TITLE = {MmWave Radar and Vision Fusion for Object Detection in Autonomous Driving: A Review},
+	JOURNAL = {Sensors},
+	VOLUME = {22},
+	YEAR = {2022},
+	NUMBER = {7},
+	ARTICLE-NUMBER = {2542},
+	PubMedID = {35408157},
+	ISSN = {1424-8220},
+	ABSTRACT = {With autonomous driving developing in a booming stage, accurate object detection in complex scenarios attract wide attention to ensure the safety of autonomous driving. Millimeter wave (mmWave) radar and vision fusion is a mainstream solution for accurate obstacle detection. This article presents a detailed survey on mmWave radar and vision fusion based obstacle detection methods. First, we introduce the tasks, evaluation criteria, and datasets of object detection for autonomous driving. The process of mmWave radar and vision fusion is then divided into three parts: sensor deployment, sensor calibration, and sensor fusion, which are reviewed comprehensively. Specifically, we classify the fusion methods into data level, decision level, and feature level fusion methods. In addition, we introduce three-dimensional(3D) object detection, the fusion of lidar and vision in autonomous driving and multimodal information fusion, which are promising for the future. Finally, we summarize this article.}
+}
+
+
+@ARTICLE{Palffy2023,
+	author={Palffy, Andras and Kooij, Julian F. P. and Gavrila, Dariu M.},
+	journal={IEEE Transactions on Intelligent Vehicles}, 
+	title={Detecting Darting Out Pedestrians With Occlusion Aware Sensor Fusion of Radar and Stereo Camera}, 
+	year={2023},
+	volume={8},
+	number={2},
+	pages={1459-1472},
+	keywords={Radar;Cameras;Radar detection;Radar tracking;Automobiles;Laser radar;Intelligent vehicles;Advanced driver assistance systems;millimeter wave radar;object detection;radar detection}
+}
+
+
+@article{Poudel_2025,
+	title={Joint Pedestrian and Vehicle Traffic Optimization in Urban Environments using Reinforcement Learning},
+	author={Poudel, Bibek and Wang, Xuan and Li, Weizi and Zhu, Lei and Heaslip, Kevin},
+	journal={arXiv preprint arXiv:2504.05018},
+	year={2025}
+}
+
+@inproceedings{kim2022did,
+	title={Did you get what you paid for? Rethinking annotation cost of deep learning based computer aided detection in chest radiographs},
+	author={Kim, Tae Soo and Jang, Geonwoon and Lee, Sanghyup and Kooi, Thijs},
+	booktitle={International Conference on Medical Image Computing and Computer-Assisted Intervention},
+	pages={261--270},
+	year={2022},
+	organization={Springer}
+}
+
+@article{farhi2014,
+	title={An algebraic approach for modeling and simulation of road traffic networks},
+	author={Farhi, Nadir and Haj-Salem, Habib and Lebacque, Jean-Patrick},
+	journal={arXiv preprint arXiv:1406.6929},
+	year={2014}
+}
+
+@article{du2022,
+	title={Traffic signal control in mixed traffic environment based on advance decision and reinforcement learning},
+	author={Du, Yu and ShangGuan, Wei and Chai, Linguo},
+	journal={Transportation safety and environment},
+	volume={4},
+	number={4},
+	pages={tdac027},
+	year={2022},
+	publisher={Oxford University Press}
+}
+
+@inproceedings{rome2025,
+	title={Improving Pedestrian Safety at Intersections Using Probabilistic Models and Monte Carlo Simulations},
+	author={Rome Bagabaldo, Alben and Hackl, J{\"u}rgen},
+	booktitle={International Conference on Transportation and Development 2025},
+	pages={252--261},
+	year={2025}
+}

@@ -1,0 +1,65 @@
+%列举文章中出现的数学符号及其含义
+
+\chapter{\heiti{主要数学符号}}
+\begin{longtable}{p{4.0cm}p{11.0cm}}
+	\heiti{符号}				 &\heiti{含义}														 	       \\
+	$b$ 					        & 路段单元  	                          \\	
+	$k$			                    & 控制步                          \\
+	$m$			                    & 瓶颈路段组                          \\
+	$\mathcal{Q}$, $q$              & 流量                          \\
+	$K$, $\varkappa$		        & 密度                          \\
+	$v$, $v_f$			            & 速度，畅行速度                         \\
+	$c$			                    & 通行能力                          \\
+	$um$			                & 上游主线             \\ 
+	$dm$			                & 下游主线             \\ 
+	$S$, $s$			            & 状态空间，状态，$s\in S$           \\ 
+	$A$, $a$		                & 动作空间，动作，$a\in A$            \\ 
+	$P$		                        & 转移概率，$P=S\times A\times S$            \\ 
+	$R$, $R_s$, $R_g$	            & 奖励函数，单步奖励函数，全局奖励函数            \\
+	$\gamma$		                & 折扣因子，$\gamma\in\left[\left.0,\ 1\right)\right.$        \\ 
+	$\pi\left(a_t\middle| s_t\right)$, $\pi^\ast$		& 策略，最优策略            \\
+	$G_t$			                & 总奖励             \\
+	$N_t$			                & 时刻 $t$ 的剩余任务             \\
+	$Q_\pi\left(s,a\right)$			& 状态动作价值函数             \\
+	$f_{b,k}^{in}$, $f_{b,k}^{out}$	& 主线路段单元 $b$ 在第 $k$  个控制步的进、出车辆数       \\
+	$F_{in}$, $F_{out}$	                & 路网的进、出车辆数       \\
+	$\phi_{i,k}$	                & 第 $k$ 个控制步入口匝道 $i$ 的平均排队长度    \\
+	$\phi_i^{th}$	                & 入口匝道 $i$ 的排队长度阈值      \\
+	$Red_{i,k}$	                    & 第 $k$ 个控制步入口匝道 $i$ 的红灯时间      \\
+	$C_{i}$	                        & 入口匝道 $i$ 的信控周期时间      \\
+	$TP_{\delta}$	                & $\delta$ 时段的路网通过车辆数      \\
+	$TP_{\delta}^{bl}$	            & $\delta$ 时段的路网通过车辆数基线值      \\
+	$\sigma\left(x\right)$, $\omega$, $\lambda$	        & sigmoid函数的表达式及系数            \\
+	$q_{i,k}$	                    & 第 $k$ 个控制步入口匝道 $i$ 的调节率      \\
+	$\varepsilon$	                & OD信息奖励函数中的调整系数      \\
+	$I_{i,b,k}$	                    & 在第 $k$ 个控制步，针对瓶颈路段 $b$ ，入口匝道 $i$ 的关联度      \\
+	$I_{i,e,k}$	                    & 在第 $k$ 个控制步，路段组 $e$ 内入口匝道 $i$ 的综合关联度      \\
+	$\mu\left(s\middle|\theta^\mu\right)$	            & Actor网络  \\
+	$Q\left(s,a\middle|\theta^Q\right)$	                & Critic网络  \\
+	$\aleph$, $\epsilon_{epi}$, $\xi$	                & 噪声，噪声因子，遵循高斯分布的随机数  \\
+	$\mathrm{\nabla}_{\theta^\mu}J$	                    & 策略网络的梯度  \\
+	$y_i$	                        & 期望的状态动作值  \\
+	$LOSS$	                        & 损失函数  \\
+	$\theta^Q$, $\theta^\mu$		& Critic网络参数，Actor网络参数           \\
+	$\tau$	                        & 更新参数 \\
+	$\mathfrak{L}$	                & 控制步长 \\
+	$\mathcal{T}$	                & 总仿真时长 \\
+	$\alpha$, $\beta$, $\eta$	    & 各奖励的权重系数            \\
+	$\mathcal{G}$	                & 博弈 \\
+	$u$	                            & 效用函数 \\
+	$\mathcal{P}\left (X \right)$   & 势函数    \\
+	$\hat{\omega}_m$                & 0-1变量    \\
+	$\omega_{m,k}$                  & 瓶颈路段组 $m$ 的速度权重   \\
+	$\omega_{i,m,k}$                & 瓶颈路段组 $m$ 的OD权重   \\
+	$\mathcal{S}^\prime$, $\mathcal{S}$	    & 交通速度的预测值、观测值            \\
+	$\textit{\textbf{W}}_\textit{\textbf{f}}$, $\textit{\textbf{W}}_\textit{\textbf{g}}$ & 卷积核参数 \\
+	$\star$                         & 卷积操作    \\
+	$\textit{\textbf{A}}_{t,i,j}^\mathcal{S}$     & $t$ 时段路段 $i,j$ 的车速关联权重矩阵    \\
+	$\textit{\textbf{W}}^\mathcal{S}$             & 权重参数矩阵  \\
+	$\textit{\textbf{A}}^\mathcal{O}$             & 不同路段动态流量的关联权重 \\
+	$\textit{\textbf{A}}^\mathcal{SO}$            & 路段车速与流量的关联矩阵   \\
+	$\textit{\textbf{K}}^\mathcal{SO}$            & 流量对车速的影响 
+	
+	
+	\\                             													
+\end{longtable}

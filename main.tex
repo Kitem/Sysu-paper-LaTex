@@ -1,0 +1,98 @@
+\documentclass{classes/sysuthesis}%论文的核心格式配置文件
+
+\usepackage{multirow} % 表格合并居中
+\usepackage{graphicx}
+\usepackage{lscape}
+\usepackage{ctex}
+\usepackage{array}
+\input{docs/Information}     % 论文相关信息
+\input{docs/Abstract}     % 摘要内容
+
+\renewcommand\floatpagefraction{.9}
+\renewcommand\topfraction{.9}
+\renewcommand\bottomfraction{.9}
+\renewcommand\textfraction{.1}
+\setcounter{totalnumber}{50}
+\setcounter{topnumber}{50}
+\setcounter{bottomnumber}{50}
+
+%\usepackage{algpseudocode} % 提供 algorithmicx 环境
+\usepackage[ruled,vlined]{algorithm2e}  % 添加宏包
+\usepackage{longtable}%处理过长表格的包
+\usepackage{tabularx}%灵活的表格式
+\usepackage{etoolbox}
+\usepackage[figuresright]{rotating} %旋转表格
+\AtBeginEnvironment{tabular}{\small} % 设置所有 tabular 环境的字体大小为 \small，根据需要设置
+
+\begin{document}
+
+    % 论文前置部分
+    \frontmatter
+        \pagenumbering{Roman}
+        \maketitle    % 扉页
+        \makedisclaim       % 原创性及学位论文使用授权声明 
+         
+	    \makeabstract       % 中英文摘要
+        \maketableofcontents        % 目录
+        
+		\makelistoffiguretable
+        
+        %缩略语
+        \include{docs/Acronym}
+        \newclearpage
+        
+        %数学符号
+        %\include{docs/Symbol}
+        \newclearpage
+
+    % 论文主体部分
+    \mainmatter
+        % 引言
+		\setlength{\abovedisplayshortskip}{-2ex}
+%		\setlength{\belowdisplayshortskip}{0.5ex}
+
+
+        % 正文
+        \include{docs/Chapter_01}
+%        \newclearpage
+        \include{docs/Chapter_02}
+%        \newclearpage
+        \include{docs/Chapter_03}
+%        \newclearpage
+        \include{docs/Chapter_04}
+%        \newclearpage
+        \include{docs/Chapter_05}
+%        \newclearpage
+        \include{docs/Chapter_06}
+%        \newclearpage
+        % 结语
+
+    % 附录部分
+    \backmatter
+        % 参考文献
+        \newclearpage
+        \makereferences %模版里自定义的参考文献格式，不会直接出现在左侧结构栏
+        \newclearpage
+        
+% 下面这行也是参考文献。一般先使用下面这个，注释掉上面，生成bbl文件等；然后注释下面，保留上面。期待其他人更好办法。
+		%\bibliographystyle{Bibliography/bibtex-style/gbt7714-2005-custom}  % 或其他样式（plain,unsrt, abbrv, ieeetr 等）
+		%\bibliography{Bibliography/Reference}
+        
+        % 附录
+    \appendix
+        %\include{docs/Appendix1}
+%        \newclearpage
+       
+        %后记
+       \backmatter
+        \include{docs/Achievement}    % 科研成果目录
+        \newclearpage
+        
+        \include{docs/Acknowledgements}    % 致谢
+%        \newclearpage
+        
+        \include{docs/Postscript}    % 中山大学学位论文版权使用授权书
+%        \newclearpage
+
+\end{document}
+

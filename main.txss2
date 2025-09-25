@@ -1,0 +1,102 @@
+{
+    "InternalPDFViewer": {
+        "Embedded": true,
+        "File": "main.pdf"
+    },
+    "Session": {
+        "Bookmarks": [
+            {
+                "bookmarkNumber": 1,
+                "fileName": "docs/Chapter_01.tex",
+                "lineNumber": 63,
+                "text": "Chapter_01.tex\n紧接着，研究内容（3）“基于群体行为规律的交叉口慢行交通行为认知”（对应第五章）直面DTP数据挑战。该部分是认知能力构建的核心环节，它利用第三章的空间语义基础和第四章的行为特性先验，成功地从DTP数据中提取并构建了认知张量的两个关键中间层：{\\bf{实际活动空间层}}，精确标定了慢行交通真实的等待和通行区域。{\\bf{动态行为状态层}}，量化了每个网格的慢行交通等待概率和通行概率。这两层的构建，标志着我们对慢行交通在交叉口内的实时行为状态有了初步但关键的量化理解。"
+            }
+        ],
+        "CurrentFile": "docs/Information.tex",
+        "FileVersion": 1,
+        "Files": [
+            {
+                "Col": 9,
+                "EditorGroup": 0,
+                "FileName": "main.tex",
+                "FirstLine": 54,
+                "FoldedLines": "",
+                "Line": 64
+            },
+            {
+                "Col": 107,
+                "EditorGroup": 0,
+                "FileName": "docs/Chapter_05.tex",
+                "FirstLine": 35,
+                "FoldedLines": "",
+                "Line": 43
+            },
+            {
+                "Col": 10,
+                "EditorGroup": 0,
+                "FileName": "docs/Chapter_04.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 695
+            },
+            {
+                "Col": 203,
+                "EditorGroup": 0,
+                "FileName": "docs/Chapter_03.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 4
+            },
+            {
+                "Col": 150,
+                "EditorGroup": 0,
+                "FileName": "docs/Chapter_07.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 3
+            },
+            {
+                "Col": 54,
+                "EditorGroup": 0,
+                "FileName": "docs/Chapter_08.tex",
+                "FirstLine": 47,
+                "FoldedLines": "",
+                "Line": 4
+            },
+            {
+                "Col": 59,
+                "EditorGroup": 0,
+                "FileName": "docs/Chapter_01.tex",
+                "FirstLine": 74,
+                "FoldedLines": "",
+                "Line": 82
+            },
+            {
+                "Col": 1095,
+                "EditorGroup": 0,
+                "FileName": "docs/Abstract.tex",
+                "FirstLine": 40,
+                "FoldedLines": "",
+                "Line": 47
+            },
+            {
+                "Col": 22,
+                "EditorGroup": 0,
+                "FileName": "Bibliography/Reference.bib",
+                "FirstLine": 1408,
+                "FoldedLines": "",
+                "Line": 1579
+            },
+            {
+                "Col": 118,
+                "EditorGroup": 0,
+                "FileName": "docs/Information.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 10
+            }
+        ],
+        "MasterFile": "",
+        "VerticalSplit": true
+    }
+}

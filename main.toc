@@ -1,0 +1,33 @@
+\contentsline {chapter}{摘要}{I}{chapter*.1}%
+\contentsline {paragraph}{\zihao {-4}\heiti [关键词]}{I}{paragraph*.2}%
+\contentsline {chapter}{ABSTRACT}{III}{paragraph*.2}%
+\contentsline {paragraph}{\textbf {[KeyWords]}}{III}{paragraph*.3}%
+\contentsline {chapter}{\heiti {主要缩略语}}{XI}{chapter*.4}%
+\contentsline {chapter}{\numberline {第1章\hspace {.3em}}绪论}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}研究背景与挑战}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}研究价值与意义}{1}{section.1.2}%
+\contentsline {section}{\numberline {1.3}主要研究内容}{1}{section.1.3}%
+\contentsline {section}{\numberline {1.4}论文章节安排}{1}{section.1.4}%
+\contentsline {chapter}{\numberline {第2章\hspace {.3em}}文献综述}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}本章小结}{3}{section.2.1}%
+\contentsline {chapter}{\numberline {第3章\hspace {.3em}}章节名称}{4}{chapter.3}%
+\contentsline {section}{\numberline {3.1}本章概述}{4}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}模型结构概述}{4}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}交叉口语义数字化表达}{4}{subsection.3.1.2}%
+\contentsline {section}{\numberline {3.2}本章小结}{5}{section.3.2}%
+\contentsline {chapter}{\numberline {第4章\hspace {.3em}}章节名称}{6}{chapter.4}%
+\contentsline {section}{\numberline {4.1}本章概述}{6}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}问题描述}{6}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}研究框架}{6}{subsection.4.1.2}%
+\contentsline {section}{\numberline {4.2}本章小结}{6}{section.4.2}%
+\contentsline {chapter}{\numberline {第5章\hspace {.3em}}章节名称}{7}{chapter.5}%
+\contentsline {section}{\numberline {5.1}本章概述}{7}{section.5.1}%
+\contentsline {section}{\numberline {5.2}本章小结}{7}{section.5.2}%
+\contentsline {chapter}{\numberline {第6章\hspace {.3em}}总结与展望}{8}{chapter.6}%
+\contentsline {section}{\numberline {6.1}研究工作总结}{8}{section.6.1}%
+\contentsline {section}{\numberline {6.2}主要创新点}{8}{section.6.2}%
+\contentsline {section}{\numberline {6.3}研究展望}{8}{section.6.3}%
+\contentsline {chapter}{参考文献}{9}{chapter*.10}%
+\contentsline {chapter}{攻读博士学位期间相关的科研成果目录}{11}{appendix*.11}%
+\contentsline {chapter}{致谢}{13}{appendix*.12}%
+\contentsline {chapter}{中山大学学位论文版权使用授权书}{14}{appendix*.13}%
